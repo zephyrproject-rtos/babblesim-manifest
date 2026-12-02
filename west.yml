@@ -21,7 +21,7 @@ manifest:
     - name: babblesim_base
       repo-path: base
       path: bsim/components
-      revision: b40fdb2f98409a3c3b596f1595e50e39b78491d9
+      revision: pull/16/head
       groups:
         - babblesim
     - name: babblesim_ext_2G4_channel_NtNcable
@@ -63,7 +63,7 @@ manifest:
     - name: babblesim_ext_2G4_libPhyComv1
       repo-path: ext_2G4_libPhyComv1
       path: bsim/components/ext_2G4_libPhyComv1
-      revision: c8e8089a0a67c4da4bfc74ab348d6888fac81962
+      revision: pull/1/head
       groups:
         - babblesim
     - name: babblesim_ext_2G4_modem_BLE_simple
@@ -81,7 +81,7 @@ manifest:
     - name: babblesim_ext_2G4_phy_v1
       repo-path: ext_2G4_phy_v1
       path: bsim/components/ext_2G4_phy_v1
-      revision: b0e49ae3dd4d6d0f2286fd1392cee1b5206f5bbc
+      revision: pull/9/head
       groups:
         - babblesim
     - name: babblesim_ext_libCryptov1
